@@ -1,0 +1,21 @@
+# Binaries and executable files
+worldcup_app
+worldcup/worldcup_app
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Local Go Compiler
+go/
+
+# Cloned Worldcup Repository
+temp_worldcup/
+worldcup/temp_worldcup/
+
+# Test binaries
+*.test
+
+# Output log files
+*.log
